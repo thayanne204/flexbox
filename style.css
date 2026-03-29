@@ -1,0 +1,190 @@
+/* IMPORTAÇÃO DE FONTES */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap');
+
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff7fb;
+}
+
+/* TÍTULOS */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* 🔹 HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 40px;
+  background: linear-gradient(90deg, #ff9ecf, #ffc3e6);
+  color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* 🔹 MENU */
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  opacity: 0.7;
+}
+
+/* 🔹 BANNER */
+.banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 300px;
+  text-align: center;
+
+  background: linear-gradient(180deg, #ffe3f1, #ffffff);
+}
+
+.banner h2 {
+  color: #d63384;
+}
+
+.banner button {
+  font-size: 16px;
+  letter-spacing: 1px;
+  padding: 12px 25px;
+}
+
+/* 🔹 BOTÕES FLUTUANTES (GLOBAL) */
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ff7eb3, #ff4d94);
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+
+  box-shadow: 0 6px 15px rgba(255, 105, 180, 0.3);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(255, 105, 180, 0.5);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* 🔹 MAIN */
+.main {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+}
+
+/* 🔹 FILTROS */
+.filtros {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  width: 220px;
+  padding: 20px;
+
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.filtros h3 {
+  color: #d63384;
+}
+
+/* 🔹 EVENTOS */
+.eventos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  flex: 1;
+}
+
+/* 🔹 CARDS */
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  width: 260px;
+  padding: 20px;
+
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 15px;
+
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.15);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h4 {
+  color: #d63384;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+.card button {
+  margin-top: 10px;
+}
+
+/* 🔹 EVENTO DESTAQUE */
+.card.destaque {
+  border: 2px solid #ff66a3;
+  transform: scale(1.05);
+}
+
+/* 🔹 FOOTER */
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  background: linear-gradient(90deg, #ff9ecf, #ffc3e6);
+  color: white;
+}
+
+/* 🔹 RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+  }
+
+  .filtros {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .eventos {
+    justify-content: center;
+  }
+}
